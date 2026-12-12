@@ -16,7 +16,7 @@ Official sub-project of **[XeraFun](https://xerafun.com)**.
 | **XeraFun Main Site** | **[xerafun.com](https://xerafun.com/)** | Parent Platform |
 | Cloudflare Pages | [x-texas-holdem.pages.dev](https://x-texas-holdem.pages.dev/) | Mirror |
 | Vercel | [x-texas-holdem.vercel.app](https://x-texas-holdem.vercel.app/) | Mirror |
-| GitHub Pages | [xera-2011.github.io/x-texas-holdem](https://xera-2011.github.io/x-texas-holdem/) | Mirror |
+| GitHub Pages | [xerafun.github.io/x-texas-holdem](https://xerafun.github.io/x-texas-holdem/) | Mirror |
 
 ## 🛠️ Commands
 

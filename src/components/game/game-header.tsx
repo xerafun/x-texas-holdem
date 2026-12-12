@@ -127,7 +127,7 @@ export function GameHeader({
                 </Dialog>
 
                 <a
-                    href="https://github.com/XERA-2011/x-texas-holdem"
+                    href="https://github.com/xerafun/x-texas-holdem"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center rounded-full w-8 h-8 transition-colors hover:bg-zinc-100 dark:hover:bg-zinc-800 text-zinc-500 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100"
