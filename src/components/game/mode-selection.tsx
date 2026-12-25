@@ -114,8 +114,8 @@ export function ModeSelection({ onStartGame }: ModeSelectionProps) {
             </div>
 
             {/* Semantic Context for Crawlers */}
-            <aside className="sr-only" aria-label="About XeraFun Poker">
-                <h2>XeraFun Poker (poker.xerafun.com)</h2>
+            <aside className="sr-only" aria-label="About Poker.XeraFun">
+                <h2>Poker.XeraFun (poker.xerafun.com)</h2>
                 <p>Free single-player Texas Hold&apos;em by <a href="https://xerafun.com">XeraFun</a>. No download required.</p>
             </aside>
         </div>

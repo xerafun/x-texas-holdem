@@ -1,6 +1,6 @@
 {
-  "name": "XeraFun 德州扑克",
-  "short_name": "XeraFun德州",
+  "name": "Poker.XeraFun",
+  "short_name": "Poker.XeraFun",
   "description": "XeraFun 旗下免费单机德州扑克，无需下载，即点即玩。",
   "start_url": "/",
   "scope": "/",

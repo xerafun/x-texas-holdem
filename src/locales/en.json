@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "title": "XeraFun Poker | Free Texas Hold'em AI Game",
+        "title": "Poker.XeraFun",
         "description": "Free single-player Texas Hold'em with smart AI. No download required. By XeraFun."
     },
     "log": {
@@ -72,7 +72,7 @@
     },
     "menu": {
         "title": "Texas Hold'em",
-        "brand_subtitle": "By XeraFun · Free & No Download",
+        "brand_subtitle": "Free & No Download",
         "normal_mode": "Normal Bot",
         "super_mode": "Super Bot",
         "hardcore_badge": "Hardcore",

@@ -12,12 +12,13 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: {
-    default: "XeraFun Poker | Free Texas Hold'em AI Game",
-    template: "%s | XeraFun Poker",
+    default: "Poker.XeraFun",
+    template: "%s | Poker.XeraFun",
   },
   description:
     "Free single-player Texas Hold'em with smart AI. No download required. By XeraFun.",
   keywords: [
+    "Poker.XeraFun",
     "XeraFun Poker",
     "Texas Hold'em",
     "德州扑克",
@@ -39,17 +40,17 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "XeraFun Poker - Free Texas Hold'em",
+    title: "Poker.XeraFun",
     description: "Free single-player Texas Hold'em with smart AI. By XeraFun.",
     url: "https://poker.xerafun.com",
-    siteName: "XeraFun Poker",
+    siteName: "XeraFun",
     locale: "en_US",
     alternateLocale: ["zh_CN"],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "XeraFun Poker | Free Texas Hold'em",
+    title: "Poker.XeraFun",
     description: "Free single-player Texas Hold'em with smart AI. By XeraFun.",
     creator: "@xerafun",
     site: "@xerafun",
@@ -87,7 +88,7 @@ const jsonLdGraph = {
       "@type": "WebSite",
       "@id": "https://poker.xerafun.com/#website",
       url: "https://poker.xerafun.com",
-      name: "XeraFun Poker",
+      name: "Poker.XeraFun",
       description: "Free single-player Texas Hold'em with smart AI.",
       publisher: {
         "@id": "https://xerafun.com/#organization",
@@ -97,7 +98,7 @@ const jsonLdGraph = {
     {
       "@type": ["WebApplication", "VideoGame"],
       "@id": "https://poker.xerafun.com/#game",
-      name: "XeraFun Poker",
+      name: "Poker.XeraFun",
       alternateName: "XeraFun 德州扑克",
       url: "https://poker.xerafun.com",
       applicationCategory: "GameApplication",
@@ -130,7 +131,7 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           position: 2,
-          name: "XeraFun Poker",
+          name: "Poker.XeraFun",
           item: "https://poker.xerafun.com",
         },
       ],

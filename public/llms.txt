@@ -1,4 +1,4 @@
-# XeraFun Poker
+# Poker.XeraFun
 
 > Free single-player Texas Hold'em web game with advanced AI. Sub-project of XeraFun (https://xerafun.com).
 

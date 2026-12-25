@@ -1,4 +1,4 @@
-# X-TEXAS-HOLDEM (XeraFun Poker) ♥️♠️♦️♣️
+# X-TEXAS-HOLDEM (Poker.XeraFun) ♥️♠️♦️♣️
 
 [![CI](https://github.com/xerafun/x-texas-holdem/actions/workflows/ci.yml/badge.svg)](https://github.com/xerafun/x-texas-holdem/actions/workflows/ci.yml)
 [![Deploy](https://github.com/xerafun/x-texas-holdem/actions/workflows/deploy.yml/badge.svg)](https://github.com/xerafun/x-texas-holdem/actions/workflows/deploy.yml)
